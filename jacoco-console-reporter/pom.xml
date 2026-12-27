@@ -18,7 +18,7 @@
     <licenses>
         <license>
             <name>GNU Lesser General Public License v3.0</name>
-            <url>https://raw.githubusercontent.com/svaningelgem/jacoco-console-reporter/refs/heads/master/LICENSE</url>
+            <url>https://raw.githubusercontent.com/svaningelgem/jacoco-console-reporter/refs/heads/main/LICENSE</url>
         </license>
     </licenses>
 
@@ -34,7 +34,7 @@
     <scm>
         <connection>scm:git:git://github.com/svaningelgem/jacoco-console-reporter.git</connection>
         <developerConnection>scm:git:ssh://github.com:svaningelgem/jacoco-console-reporter.git</developerConnection>
-        <url>https://github.com/svaningelgem/jacoco-console-reporter/tree/master</url>
+        <url>https://github.com/svaningelgem/jacoco-console-reporter/tree/main</url>
     </scm>
 
     <dependencies>
